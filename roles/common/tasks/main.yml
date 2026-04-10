@@ -1,0 +1,9 @@
+# roles/common/tasks/main.yml
+- name: Install base packages
+  apt:
+    name:
+      - python3
+      - python3-pip
+      - git
+      - nginx
+    update_cache: yes
